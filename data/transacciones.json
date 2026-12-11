@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:14:57.739Z",
+  "lastUpdated": "2026-12-11T14:15:51.827Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 49,
+      "fecha": "2026-12-11",
+      "semana": "Semana 2",
+      "tipo": "Gasto Fijo",
+      "categoria": "Pago de Deudas y Préstamos",
+      "concepto": "Alquiler",
+      "medioPago": "Efectivo",
+      "monto": 996000,
+      "notas": "Cancelar deuda Claudio Capenti"
+    },
     {
       "id": 48,
       "fecha": "2026-12-01",
