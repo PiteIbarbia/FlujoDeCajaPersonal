@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:35:45.171Z",
+  "lastUpdated": "2026-12-11T14:36:05.785Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 65,
+      "fecha": "2026-12-05",
+      "semana": "Semana 1",
+      "tipo": "Gasto Variable",
+      "categoria": "Salidas, Bares y Restaurantes",
+      "concepto": "Siroco",
+      "medioPago": "Tarjeta de Débito",
+      "monto": 8000,
+      "notas": "Helado"
+    },
     {
       "id": 64,
       "fecha": "2026-12-05",
