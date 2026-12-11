@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:19:42.224Z",
+  "lastUpdated": "2026-12-11T14:20:26.905Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 53,
+      "fecha": "2026-12-03",
+      "semana": "Semana 1",
+      "tipo": "Ingreso",
+      "categoria": "Honorarios / Freelance",
+      "concepto": "Ignacio Tecnologia",
+      "medioPago": "Transferencia / Billetera Virtual (Mercado Pago, etc.)",
+      "monto": 50000,
+      "notas": "AP solar Jose"
+    },
     {
       "id": 52,
       "fecha": "2026-12-02",
