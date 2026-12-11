@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:15:57.239Z",
+  "lastUpdated": "2026-12-11T14:16:52.430Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 50,
+      "fecha": "2026-12-02",
+      "semana": "Semana 1",
+      "tipo": "Ingreso",
+      "categoria": "Otros Ingresos",
+      "concepto": "Carola Carne",
+      "medioPago": "Transferencia / Billetera Virtual (Mercado Pago, etc.)",
+      "monto": 81400,
+      "notas": "Carne Premium"
+    },
     {
       "id": 49,
       "fecha": "2026-12-11",
