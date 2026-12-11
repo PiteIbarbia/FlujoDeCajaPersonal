@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:38:50.350Z",
+  "lastUpdated": "2026-12-11T14:39:10.503Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 70,
+      "fecha": "2026-12-05",
+      "semana": "Semana 1",
+      "tipo": "Gasto Variable",
+      "categoria": "Supermercado y Alimentos del Hogar",
+      "concepto": "Coto",
+      "medioPago": "Transferencia / Billetera Virtual (Mercado Pago, etc.)",
+      "monto": 4500,
+      "notas": "Yerba"
+    },
     {
       "id": 69,
       "fecha": "2026-12-08",
