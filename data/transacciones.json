@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:24:42.163Z",
+  "lastUpdated": "2026-12-11T14:25:46.489Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 59,
+      "fecha": "2026-12-04",
+      "semana": "Semana 1",
+      "tipo": "Gasto Variable",
+      "categoria": "Delivery y Comida Rápida",
+      "concepto": "Mc Donald's",
+      "medioPago": "Tarjeta de Débito",
+      "monto": 19999,
+      "notas": ""
+    },
     {
       "id": 58,
       "fecha": "2026-12-03",
