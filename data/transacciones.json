@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:16:52.430Z",
+  "lastUpdated": "2026-12-11T14:17:40.404Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 51,
+      "fecha": "2026-12-02",
+      "semana": "Semana 1",
+      "tipo": "Gasto Fijo",
+      "categoria": "Internet, Telefonía y Cable",
+      "concepto": "Plan Claro",
+      "medioPago": "Tarjeta de Débito",
+      "monto": 40000,
+      "notas": ""
+    },
     {
       "id": 50,
       "fecha": "2026-12-02",
