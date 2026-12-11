@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:11:36.220Z",
+  "lastUpdated": "2026-12-11T14:12:30.913Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 47,
+      "fecha": "2026-11-23",
+      "semana": "Semana 4",
+      "tipo": "Gasto Hormiga",
+      "categoria": "Café al paso y Desayunos fuera",
+      "concepto": "Starbucks",
+      "medioPago": "Tarjeta de Débito",
+      "monto": 10500,
+      "notas": ""
+    },
     {
       "id": 46,
       "fecha": "2026-11-23",
