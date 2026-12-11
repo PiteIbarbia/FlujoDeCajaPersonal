@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:39:49.510Z",
+  "lastUpdated": "2026-12-11T14:40:29.627Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 72,
+      "fecha": "2026-12-09",
+      "semana": "Semana 2",
+      "tipo": "Gasto Hormiga",
+      "categoria": "Café al paso y Desayunos fuera",
+      "concepto": "Mc Donald's",
+      "medioPago": "Tarjeta de Débito",
+      "monto": 3300,
+      "notas": "Cafe"
+    },
     {
       "id": 71,
       "fecha": "2026-12-05",
