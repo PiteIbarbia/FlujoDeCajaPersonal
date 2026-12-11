@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:32:32.990Z",
+  "lastUpdated": "2026-12-11T14:34:10.724Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 64,
+      "fecha": "2026-12-01",
+      "semana": "Semana 1",
+      "tipo": "Gasto Variable",
+      "categoria": "Salidas, Bares y Restaurantes",
+      "concepto": "El Angel",
+      "medioPago": "Tarjeta de Débito",
+      "monto": 20000,
+      "notas": ""
+    },
     {
       "id": 63,
       "fecha": "2026-12-01",
