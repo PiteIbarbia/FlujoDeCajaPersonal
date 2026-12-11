@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:23:06.327Z",
+  "lastUpdated": "2026-12-11T14:23:44.385Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 57,
+      "fecha": "2026-12-04",
+      "semana": "Semana 1",
+      "tipo": "Ingreso",
+      "categoria": "Otros Ingresos",
+      "concepto": "Santi Perrotta Carne",
+      "medioPago": "Transferencia / Billetera Virtual (Mercado Pago, etc.)",
+      "monto": 110040,
+      "notas": "Carne Premium"
+    },
     {
       "id": 56,
       "fecha": "2026-12-04",
