@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:25:46.489Z",
+  "lastUpdated": "2026-12-11T14:28:50.314Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 60,
+      "fecha": "2026-12-05",
+      "semana": "Semana 1",
+      "tipo": "Gasto Variable",
+      "categoria": "Transporte y Combustible",
+      "concepto": "SUBE",
+      "medioPago": "Tarjeta de Débito",
+      "monto": 15000,
+      "notas": ""
+    },
     {
       "id": 59,
       "fecha": "2026-12-04",
