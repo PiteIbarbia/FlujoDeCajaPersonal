@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:31:31.779Z",
+  "lastUpdated": "2026-12-11T14:32:32.990Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 63,
+      "fecha": "2026-12-01",
+      "semana": "Semana 1",
+      "tipo": "Gasto Variable",
+      "categoria": "Ropa y Calzado",
+      "concepto": "Otros",
+      "medioPago": "Tarjeta de Débito",
+      "monto": 78000,
+      "notas": ""
+    },
     {
       "id": 62,
       "fecha": "2026-12-02",
