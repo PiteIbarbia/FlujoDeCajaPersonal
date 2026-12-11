@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:30:13.245Z",
+  "lastUpdated": "2026-12-11T14:31:31.779Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 62,
+      "fecha": "2026-12-02",
+      "semana": "Semana 1",
+      "tipo": "Gasto Hormiga",
+      "categoria": "Compras Impulsivas / Antojos",
+      "concepto": "Carne Premium",
+      "medioPago": "Tarjeta de Débito",
+      "monto": 49115,
+      "notas": "Lucas Arata"
+    },
     {
       "id": 61,
       "fecha": "2026-12-01",
