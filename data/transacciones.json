@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:40:29.627Z",
+  "lastUpdated": "2026-12-11T14:41:27.962Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 73,
+      "fecha": "2026-12-08",
+      "semana": "Semana 2",
+      "tipo": "Gasto Fijo",
+      "categoria": "Suscripciones Digitales (Streaming, Apps)",
+      "concepto": "Google One",
+      "medioPago": "Tarjeta de Débito",
+      "monto": 2574.09,
+      "notas": ""
+    },
     {
       "id": 72,
       "fecha": "2026-12-09",
