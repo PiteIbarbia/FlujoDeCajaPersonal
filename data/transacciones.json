@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:07:40.657Z",
+  "lastUpdated": "2026-12-11T14:09:35.309Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 44,
+      "fecha": "2026-12-11",
+      "semana": "Semana 2",
+      "tipo": "Gasto Hormiga",
+      "categoria": "Compras Impulsivas / Antojos",
+      "concepto": "Otros",
+      "medioPago": "Transferencia / Billetera Virtual (Mercado Pago, etc.)",
+      "monto": 20000,
+      "notas": ""
+    },
     {
       "id": 43,
       "fecha": "2026-11-20",
