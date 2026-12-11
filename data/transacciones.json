@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:39:10.503Z",
+  "lastUpdated": "2026-12-11T14:39:49.510Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 71,
+      "fecha": "2026-12-05",
+      "semana": "Semana 1",
+      "tipo": "Gasto Hormiga",
+      "categoria": "Compras Impulsivas / Antojos",
+      "concepto": "Carne Premium",
+      "medioPago": "Transferencia / Billetera Virtual (Mercado Pago, etc.)",
+      "monto": 116961,
+      "notas": "Lucas Arata"
+    },
     {
       "id": 70,
       "fecha": "2026-12-05",
