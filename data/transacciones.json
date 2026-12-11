@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:37:29.889Z",
+  "lastUpdated": "2026-12-11T14:37:44.026Z",
   "saldoInicialBase": 0,
   "transacciones": [
     {
@@ -52,11 +52,11 @@
       "fecha": "2026-12-01",
       "semana": "Semana 1",
       "tipo": "Gasto Variable",
-      "categoria": "Ropa y Calzado",
-      "concepto": "Otros",
+      "categoria": "Danza, Ballet y Actividades Deportivas",
+      "concepto": "Ballet",
       "medioPago": "Tarjeta de Débito",
       "monto": 78000,
-      "notas": ""
+      "notas": "Mes"
     },
     {
       "id": 62,
