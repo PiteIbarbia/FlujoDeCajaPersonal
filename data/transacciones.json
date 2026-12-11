@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:38:14.240Z",
+  "lastUpdated": "2026-12-11T14:38:50.350Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 69,
+      "fecha": "2026-12-08",
+      "semana": "Semana 2",
+      "tipo": "Ingreso",
+      "categoria": "Otros Ingresos",
+      "concepto": "Venta reloj Garmin",
+      "medioPago": "Transferencia / Billetera Virtual (Mercado Pago, etc.)",
+      "monto": 50000,
+      "notas": "Lolo Urbina"
+    },
     {
       "id": 68,
       "fecha": "2026-12-07",
