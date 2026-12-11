@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:37:44.026Z",
+  "lastUpdated": "2026-12-11T14:38:14.240Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 68,
+      "fecha": "2026-12-07",
+      "semana": "Semana 1",
+      "tipo": "Ingreso",
+      "categoria": "Otros Ingresos",
+      "concepto": "Luces",
+      "medioPago": "Transferencia / Billetera Virtual (Mercado Pago, etc.)",
+      "monto": 20000,
+      "notas": "Damuca"
+    },
     {
       "id": 67,
       "fecha": "2026-12-07",
