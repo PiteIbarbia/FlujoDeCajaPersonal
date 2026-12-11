@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:10:56.547Z",
+  "lastUpdated": "2026-12-11T14:11:36.220Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 46,
+      "fecha": "2026-11-23",
+      "semana": "Semana 4",
+      "tipo": "Gasto Variable",
+      "categoria": "Delivery y Comida Rápida",
+      "concepto": "PedidosYa",
+      "medioPago": "Tarjeta de Débito",
+      "monto": 9609,
+      "notas": ""
+    },
     {
       "id": 45,
       "fecha": "2026-12-21",
