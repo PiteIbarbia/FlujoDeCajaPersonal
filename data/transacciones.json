@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:41:27.962Z",
+  "lastUpdated": "2026-12-11T14:42:04.867Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 74,
+      "fecha": "2026-12-09",
+      "semana": "Semana 2",
+      "tipo": "Gasto Fijo",
+      "categoria": "Suscripciones Digitales (Streaming, Apps)",
+      "concepto": "Paramount Plus",
+      "medioPago": "Tarjeta de Débito",
+      "monto": 4725,
+      "notas": ""
+    },
     {
       "id": 73,
       "fecha": "2026-12-08",
