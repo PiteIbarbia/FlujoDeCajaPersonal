@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:21:06.701Z",
+  "lastUpdated": "2026-12-11T14:22:14.849Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 55,
+      "fecha": "2026-12-02",
+      "semana": "Semana 1",
+      "tipo": "Gasto Variable",
+      "categoria": "Danza, Ballet y Actividades Deportivas",
+      "concepto": "Saltos Ornamentales",
+      "medioPago": "Transferencia / Billetera Virtual (Mercado Pago, etc.)",
+      "monto": 45000,
+      "notas": ""
+    },
     {
       "id": 54,
       "fecha": "2026-12-03",
