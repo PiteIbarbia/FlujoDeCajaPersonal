@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T13:59:06.873Z",
+  "lastUpdated": "2026-12-11T14:00:06.043Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 40,
+      "fecha": "2026-11-24",
+      "semana": "Semana 4",
+      "tipo": "Gasto Hormiga",
+      "categoria": "Kiosco, Snacks y Golosinas",
+      "concepto": "Otros",
+      "medioPago": "Transferencia / Billetera Virtual (Mercado Pago, etc.)",
+      "monto": 4000,
+      "notas": ""
+    },
     {
       "id": 39,
       "fecha": "2026-11-22",
