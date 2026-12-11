@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:12:30.913Z",
+  "lastUpdated": "2026-12-11T14:14:57.739Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 48,
+      "fecha": "2026-12-01",
+      "semana": "Semana 1",
+      "tipo": "Ingreso",
+      "categoria": "Sueldo / Salario",
+      "concepto": "Guillermo Mattioli",
+      "medioPago": "Transferencia / Billetera Virtual (Mercado Pago, etc.)",
+      "monto": 1245000,
+      "notas": ""
+    },
     {
       "id": 47,
       "fecha": "2026-11-23",
