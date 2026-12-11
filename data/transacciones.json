@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-11-22T23:17:41.547Z",
+  "lastUpdated": "2026-12-11T13:59:06.873Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 39,
+      "fecha": "2026-11-22",
+      "semana": "Semana 4",
+      "tipo": "Gasto Fijo",
+      "categoria": "Suscripciones Digitales (Streaming, Apps)",
+      "concepto": "Meli+",
+      "medioPago": "Transferencia / Billetera Virtual (Mercado Pago, etc.)",
+      "monto": 21990,
+      "notas": ""
+    },
     {
       "id": 38,
       "fecha": "2026-11-21",
