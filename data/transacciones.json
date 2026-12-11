@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:22:14.849Z",
+  "lastUpdated": "2026-12-11T14:23:06.327Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 56,
+      "fecha": "2026-12-04",
+      "semana": "Semana 1",
+      "tipo": "Ingreso",
+      "categoria": "Otros Ingresos",
+      "concepto": "Manuel carne",
+      "medioPago": "Transferencia / Billetera Virtual (Mercado Pago, etc.)",
+      "monto": 208300,
+      "notas": "Carne Premium"
+    },
     {
       "id": 55,
       "fecha": "2026-12-02",
