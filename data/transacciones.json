@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:04:20.388Z",
+  "lastUpdated": "2026-12-11T14:07:40.657Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 43,
+      "fecha": "2026-11-20",
+      "semana": "Semana 3",
+      "tipo": "Gasto Variable",
+      "categoria": "Danza, Ballet y Actividades Deportivas",
+      "concepto": "Ballet",
+      "medioPago": "Transferencia / Billetera Virtual (Mercado Pago, etc.)",
+      "monto": 20000,
+      "notas": "Clase particular Olga de Micheli"
+    },
     {
       "id": 42,
       "fecha": "2026-11-23",
