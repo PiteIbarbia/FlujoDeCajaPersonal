@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:36:05.785Z",
+  "lastUpdated": "2026-12-11T14:37:00.530Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 66,
+      "fecha": "2026-12-07",
+      "semana": "Semana 1",
+      "tipo": "Gasto Hormiga",
+      "categoria": "Café al paso y Desayunos fuera",
+      "concepto": "The Coffee Store",
+      "medioPago": "Tarjeta de Débito",
+      "monto": 9900,
+      "notas": ""
+    },
     {
       "id": 65,
       "fecha": "2026-12-05",
