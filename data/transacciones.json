@@ -1,8 +1,19 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11T14:23:44.385Z",
+  "lastUpdated": "2026-12-11T14:24:42.163Z",
   "saldoInicialBase": 0,
   "transacciones": [
+    {
+      "id": 58,
+      "fecha": "2026-12-03",
+      "semana": "Semana 1",
+      "tipo": "Ingreso",
+      "categoria": "Honorarios / Freelance",
+      "concepto": "Carne Premium",
+      "medioPago": "Transferencia / Billetera Virtual (Mercado Pago, etc.)",
+      "monto": 35000,
+      "notas": ""
+    },
     {
       "id": 57,
       "fecha": "2026-12-04",
